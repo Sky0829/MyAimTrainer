@@ -1,0 +1,58 @@
+# 這份 .gitignore 必須放在 Unity 專案的最外層資料夾（與 Assets 同層）
+
+# Unity 核心暫存與編譯資料夾（這最重要，檔案超級大！）
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# 記憶體擷取與錄影檔案（通常很大且不需要進版控）
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Visual Studio 與其他編輯器的快取與設定檔
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity 生成的特定 meta 檔（這些不需要，但 Assets 裡的 meta 檔一定要留！）
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# 崩潰報告
+sysinfo.txt
+crashlytics-build.properties
+
+# 打包出來的遊戲成品（不要把打包好的遊戲推上 GitHub）
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# 作業系統自動生成的垃圾檔 (Windows / Mac)
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
